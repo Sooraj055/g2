@@ -1,0 +1,9 @@
+node_modules
+dist
+.claude
+stitch-refs/contact*.jpg
+stitch-refs/compare*.jpg
+stitch-refs/new2.jpg
+stitch-refs/cover2.json
+stitch-refs/hero.png
+stitch-refs/hero-bg.png

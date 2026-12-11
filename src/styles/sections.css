@@ -1,0 +1,121 @@
+/* ---------- Envelope ---------- */
+.envelope{position:fixed;inset:0;z-index:100;cursor:pointer;overflow:hidden;background:#efe6d6}
+.envelope__door{position:absolute;top:0;bottom:0;width:50%;background-size:cover;background-position:center;transition:transform 1.8s cubic-bezier(.65,0,.35,1)}
+.envelope__door--l{left:0;background-position:right center}.envelope__door--r{right:0;background-position:left center}
+.is-open .envelope__door--l{transform:translateX(-101%)}.is-open .envelope__door--r{transform:translateX(101%)}
+.envelope__seal{position:absolute;left:50%;top:50%;width:176px;height:176px;transform:translate(-50%,-50%);display:grid;place-items:center;transition:opacity .6s,transform 1.2s}
+.envelope__seal img{position:absolute;inset:0;width:100%;height:100%}
+.envelope__seal span{position:relative;font-family:var(--font-sub);font-style:italic;font-size:30px;color:#a9722f;letter-spacing:.04em;white-space:nowrap}
+.is-open .envelope__seal{opacity:0;transform:translate(-50%,-50%) scale(1.6)}
+.envelope__hint{position:absolute;left:0;right:0;bottom:46px;text-align:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(130,95,50,.6);transition:opacity .4s}
+.is-open .envelope__hint{opacity:0}
+/* ---------- Hero ---------- */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero__frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;pointer-events:none}
+.hero__content{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 40px;margin-top:-6px}
+.hero__families{margin-bottom:2px}.hero .t-date{margin-bottom:14px}.hero__invite{margin-top:18px}
+.hero__venue{margin-top:26px;font-size:12px}.hero__venue span{color:var(--ink-80)}
+.hero__discover{position:absolute;bottom:50px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;letter-spacing:.3em;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+/* ---------- Countdown ---------- */
+.countdown{padding:74px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.countdown__orn{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:6px}
+.countdown__hourglass{height:84px;width:auto;opacity:.85}.countdown__flourish{width:84px;opacity:.8}
+.countdown .t-script{font-size:38px}
+.countdown__until{opacity:.75;letter-spacing:.3em;margin-bottom:22px}
+.countdown__cells{display:flex;gap:30px;justify-content:center}
+.countdown__cells div{display:flex;flex-direction:column;align-items:center;min-width:64px}
+.countdown__cells b{font-family:var(--font-sub);font-weight:400;font-size:44px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.countdown__cells span{font-size:10px;letter-spacing:.24em;color:var(--ink-80)}
+/* ---------- Quote / scratch ---------- */
+.quote{padding-top:32px;background:var(--ivory)}
+.quote__arch{background:var(--ink);border-radius:195px 195px 0 0;padding:70px 24px 50px;text-align:center;color:#f8f1e1;display:flex;flex-direction:column;align-items:center;gap:18px}
+.quote__garland{width:270px}
+.quote__head{font-family:var(--font-script);font-weight:400;font-size:34px;line-height:1.25;letter-spacing:.03em;color:#fbf6ea}
+.quote__lines{display:flex;flex-direction:column;font-size:13px;line-height:20px;color:#f8f1e1}
+.scratch{position:relative;width:280px;aspect-ratio:673/923;margin-top:14px}
+.scratch__photo{position:absolute;inset:11% 21% 18% 21%;border-radius:50%;background-size:cover;background-position:center;overflow:hidden;background-color:#efe6d4}
+.scratch canvas{width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+.scratch__frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* ---------- Welcome ---------- */
+.welcome{position:relative;padding:80px 32px 140px;text-align:center;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:14px}
+.welcome__bot{position:absolute;top:10px;width:88px;opacity:.95}.welcome__bot--l{left:0}.welcome__bot--r{right:0}
+.welcome .t-script{font-size:44px}.welcome__fam{margin-top:6px;font-size:14px;color:var(--ink)}
+.welcome__names{font-size:44px;line-height:1.1}.welcome__names i{font-family:var(--font-sub);font-style:normal;font-size:30px}
+.welcome__lines{display:flex;flex-direction:column;margin-top:8px}
+.welcome__body{margin-top:24px;font-size:15px;line-height:26px;color:var(--ink)}
+/* ---------- Events ---------- */
+.events{padding:0 24px 20px;text-align:center}
+.events__head{display:flex;align-items:center;justify-content:center;gap:10px}
+.events__head .t-script{font-size:38px;line-height:1.1;max-width:240px}.events__arrow{width:44px;opacity:.8}
+.events__kicker{margin:8px 0 22px;font-size:10px;letter-spacing:.35em;opacity:.65}
+.events__frame{position:relative;aspect-ratio:848/1264;background-size:100% 100%;background-repeat:no-repeat;padding:25% 24% 15%;display:flex}
+.events__inner{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-start}
+.events__venue{font-size:34px;line-height:1.1;margin-top:12px}.events__loc{color:var(--ink);font-size:13px;margin-top:10px}
+.events__date{font-family:var(--font-sub);font-style:italic;font-size:14px;line-height:20px;color:var(--ink-80);margin-top:12px}
+.events__inner hr{width:46px;border:0;border-top:1px solid rgba(185,138,62,.6);margin:6px 0}
+.events__addr b{font-weight:400;font-size:15px;color:var(--ink)}.events__addr small{font-size:11px;color:var(--ink-80)}
+.events__desc{font-size:12px}.events__img{margin-top:auto;width:78%;opacity:.95}
+.events__btns{display:flex;gap:12px;justify-content:center;margin:28px 0 8px}
+/* ---------- Dress code ---------- */
+.dress{padding:112px 32px 0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;overflow:hidden}
+.dress__img{width:210px;margin-bottom:0}.dress .t-script{font-size:40px}
+.dress__code{font-size:15px;letter-spacing:.3em;margin-top:6px}
+.dress__text{margin-top:16px;font-size:14px;line-height:24px;color:var(--ink)}
+.dress__garland{width:calc(100% + 48px);max-width:none;margin:60px -24px 0}
+/* ---------- Program ---------- */
+.program{padding:8px 24px 70px;text-align:center}.program .t-script{font-size:44px}
+.program__kicker{margin:10px 0 26px;font-size:11px;letter-spacing:.3em;line-height:22px}
+.program__body{position:relative;padding-bottom:8px}
+.program__trail{position:absolute;left:50%;top:0;height:100%;width:auto;transform:translateX(-50%)}
+.program__end{width:46px;margin:0 auto;position:relative}
+.program__list{list-style:none;margin:0;padding:0;position:relative}
+.program__item{display:flex;align-items:center;gap:8px;width:50%;padding:14px 4px;margin-bottom:6px}
+.program__item.is-left{justify-content:flex-end;margin-right:50%;padding-right:46px;text-align:right}
+.program__item.is-right{margin-left:55%;padding-left:34px;flex-direction:row-reverse;justify-content:flex-end;text-align:left;width:45%}
+.program__txt{display:flex;flex-direction:column}.program__txt b{font-family:var(--font-sub);font-style:italic;font-weight:500;font-size:15px;color:var(--ink);line-height:1.2}
+.program__txt span{font-size:11px;color:var(--ink-80)}
+.program__arrow{width:22px;border-top:1px solid var(--gold);position:relative;flex:none}
+.program__arrow::after{content:'';position:absolute;right:-1px;top:-3px;border:3px solid transparent;border-left:5px solid var(--gold)}
+.is-right .program__arrow::after{right:auto;left:-1px;border-left-color:transparent;border-right:5px solid var(--gold)}
+/* ---------- Gifts ---------- */
+.gifts{margin:0 16px;padding:50px 28px 36px;text-align:center;background-color:#e9e8d8;background-size:cover;display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid rgba(74,81,36,.08)}
+.gifts .t-script{font-size:40px}.gifts__kicker{font-size:11px;letter-spacing:.3em;line-height:22px;margin:6px 0}
+.gifts__img{width:150px;margin:6px 0}.gifts__text{font-size:14px;line-height:25px;color:var(--ink)}
+.gifts__acct{margin-top:22px;font-size:11px;letter-spacing:.12em;color:var(--ink-80);line-height:18px}
+/* ---------- Travel ---------- */
+.travel{padding:72px 16px 112px;text-align:center}.travel__car{width:320px;margin:0 auto}.travel .t-script{font-size:44px;margin-top:-6px}
+.travel__text{font-family:var(--font-sub);font-style:italic;font-size:15px;line-height:22px;color:var(--ink-80);padding:10px 36px 28px}
+.hotel{position:relative;border:1px solid rgba(74,81,36,.25);background:#f9f5ee;padding:36px 22px 30px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.hotel__img{position:absolute;left:-20px;top:150px;width:80px}
+.hotel__kicker{font-size:10px;letter-spacing:.3em;opacity:.7}.hotel__name{font-size:40px;line-height:1.05;margin:4px 0 8px}
+.hotel hr{width:46px;border:0;border-top:1px solid rgba(185,138,62,.6);margin:12px 0}
+.hotel .t-body{color:var(--ink);font-size:13px}
+.hotel__lbl{font-size:9.5px;letter-spacing:.3em;opacity:.75;margin-top:14px}
+.hotel__code{font-size:18px;letter-spacing:.3em;border:1px solid rgba(74,81,36,.25);background:#ede9df;border-radius:999px;padding:8px 22px;color:var(--ink-80);margin-top:6px}
+.hotel__note{font-family:var(--font-sub);font-style:italic;font-size:11px;color:var(--ink-80)}
+.hotel__extra{margin:16px 0 14px}
+/* ---------- RSVP ---------- */
+.rsvp{text-align:center;padding-top:8px}.rsvp__title{font-size:56px}.rsvp__by{font-size:9.5px;letter-spacing:.35em;opacity:.6;margin-bottom:18px}
+.rsvp__panel{position:relative;background:var(--ink);color:#f8f1e1;padding:0 32px 56px;text-align:left}
+.rsvp__top{display:block;width:calc(100% + 64px);max-width:none;margin:0 -32px 26px;pointer-events:none}
+.rsvp label,.rsvp legend{display:block;font-size:13px;margin-bottom:8px;color:#f8f1e1}
+.rsvp input:not([type=radio]),.rsvp textarea{width:100%;background:var(--ivory);border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:11px 12px;font:inherit;font-size:13px;color:var(--ink);margin-top:8px}
+.rsvp form>label,.rsvp fieldset{margin:0 0 26px;border:0;padding:0}
+.rsvp .radio{display:flex;align-items:center;gap:10px;margin:12px 0 0;font-size:12px}
+.rsvp .radio input{appearance:none;width:18px;height:18px;border:1px solid #f8f1e1;border-radius:50%;margin:0}
+.rsvp .radio input:checked{background:radial-gradient(#f8f1e1 40%,transparent 45%)}
+.rsvp .pill{display:block;margin:6px auto 0}
+.rsvp__thanks{text-align:center;padding:30px 0;font-family:var(--font-sub);font-style:italic;font-size:20px}
+.rsvp__foot{text-align:center;margin-top:36px;font-size:12px;opacity:.85}.rsvp__foot a{color:inherit}
+@media (min-width:768px){.page{--col:520px}}
+
+.hero{background-color:#f3e9dc}
+.events__img{width:88%}
+
+.travel .t-script{margin-top:14px}.hotel__name{margin:14px 0 10px}.hotel__kicker{margin-bottom:4px}
+.program__txt b{white-space:nowrap}.program__item.is-left{padding-right:36px}.program__item.is-right{padding-left:28px}
+.events__venue{font-size:32px}.events__desc{display:none}.events__img{width:92%}
+.events__frame{padding:33% 24% 14%}.events__venue{margin-top:0}
+.events__frame{padding:44% 22% 14%}.events__venue{font-size:30px}.events__loc{margin-top:4px}.events__date{margin-top:6px}
+.events__img{max-height:84px;object-fit:contain;flex:none}.events__inner{min-height:0;overflow:hidden}
