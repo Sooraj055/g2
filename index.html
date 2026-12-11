@@ -1,12 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Wedding Invitation</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=EB+Garamond:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet" />
-  </head>
-  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wedding Invitation</title>
+  <meta name="theme-color" content="#F6F0E6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Caslon+Text:wght@400&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-locked">
+  <!-- paper grain (shared) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 .5 0"/></filter>
+  </svg>
+
+  <div id="opening" class="opening" role="dialog" aria-label="Wedding invitation opening"></div>
+
+  <header id="nav" class="nav" aria-label="Invitation navigation"></header>
+
+  <main id="invitation" class="invitation" aria-hidden="true"></main>
+  <footer id="footer" class="footer"></footer>
+
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Photo viewer"></div>
+  <audio id="music" loop preload="none"></audio>
+
+  <script type="module" src="js/main.js"></script>
+</body>
 </html>
