@@ -10,20 +10,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Caslon+Text:wght@400&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="is-locked">
+<body>
   <!-- paper grain (shared) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 .5 0"/></filter>
   </svg>
 
-  <div id="opening" class="opening" role="dialog" aria-label="Wedding invitation opening"></div>
-
-  <header id="nav" class="nav" aria-label="Invitation navigation"></header>
-
-  <main id="invitation" class="invitation" aria-hidden="true"></main>
-  <footer id="footer" class="footer"></footer>
-
-  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Photo viewer"></div>
+  <main id="invitation"></main>
   <audio id="music" loop preload="none"></audio>
 
   <script type="module" src="js/main.js"></script>
